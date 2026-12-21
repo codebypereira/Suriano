@@ -3,6 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090909">
   <meta name="description" content="Suriano, barbeiro e educador no Porto, é o criador do Método SCULPT.">
   <title>Suriano | Método SCULPT</title>
   <meta property="og:type" content="website">
@@ -17,66 +18,90 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=11">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Great+Vibes&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=13">
 </head>
 <body>
   <main>
-    <div class="portrait portrait-session">
-      <img class="portrait-photo" src="images/suriano-retrato.jpeg" width="4000" height="6000" alt="Suriano de braços cruzados">
-    </div>
-    <section class="intro" aria-labelledby="nome">
-      <p class="label">Barbeiro e educador · Porto</p>
-      <h1 id="nome">Surianooo</h1>
-      <p class="signature">Prever antes de executar.</p>
-      <div class="monogram"><img src="images/sculpt-monograma.png" alt="SC., monograma do Método SCULPT"></div>
-      <a class="hero-course-link" href="#metodo-sculpt">Conhecer o Método SCULPT <span aria-hidden="true">↓</span></a>
+    <section class="hero intro" aria-labelledby="nome">
+      <div class="hero-photo portrait portrait-session">
+        <img class="portrait-photo" src="images/suriano-retrato.jpeg" width="4000" height="6000" alt="Suriano de braços cruzados">
+      </div>
+      <div class="hero-copy">
+        <h1 id="nome">Surianooo</h1>
+        <p class="signature">Prever antes de executar.</p>
+        <div class="monogram"><img src="images/sculpt-monograma.png" alt="SC., monograma do Método SCULPT"></div>
+        <a class="hero-course-link" href="#metodo-sculpt">Conhecer o Método SCULPT</a>
+      </div>
     </section>
+
     <section class="bio" aria-labelledby="bio-titulo">
-      <h2 id="bio-titulo">QUEM SOU EU?</h2>
-      <p>Suriano é barbeiro, educador e criador do Método SCULPT.</p>
-      <p>Através desta metodologia, ensina barbeiros a <strong>compreenderem o porquê de cada técnica,</strong> desenvolvendo uma visão mais estratégica e intencional na construção dos cortes.</p>
-      <p>O objetivo é fazer com que cada profissional compreenda a <strong>geometria, as formas e as elevações,</strong> tornando-se capaz de <strong>antecipar o resultado final antes mesmo de tocar no cabelo.</strong></p>
-      <p>Atualmente vive em Portugal, onde é proprietário de uma barbearia no Porto, conciliando a prática profissional com a missão de <strong>elevar o nível técnico da barbearia através da educação.</strong></p>
+      <div class="container bio-grid">
+        <div class="bio-head">
+          <h2 id="bio-titulo">Quem sou eu?</h2>
+          <p class="bio-lead">Suriano é barbeiro, educador e criador do Método SCULPT.</p>
+        </div>
+        <div class="bio-body">
+          <p>Através desta metodologia, ensina barbeiros a <strong>compreenderem o porquê de cada técnica,</strong> desenvolvendo uma visão mais estratégica e intencional na construção dos cortes.</p>
+          <p>O objetivo é fazer com que cada profissional compreenda a <strong>geometria, as formas e as elevações,</strong> tornando-se capaz de <strong>antecipar o resultado final antes mesmo de tocar no cabelo.</strong></p>
+          <p>Atualmente vive em Portugal, onde é proprietário de uma barbearia no Porto, conciliando a prática profissional com a missão de <strong>elevar o nível técnico da barbearia através da educação.</strong></p>
+        </div>
+      </div>
     </section>
+
     <section class="cuts" aria-labelledby="cortes-titulo">
-      <div class="cuts-content">
+      <div class="container">
         <h2 id="cortes-titulo">Cortes que você vai aprender</h2>
         <ul class="cuts-grid">
           <li class="cut-card">
-            <div class="cut-photo" aria-hidden="true"></div>
+            <div class="cut-photo" aria-hidden="true">
+              <svg viewBox="0 0 100 100" fill="currentColor"><path d="M50 10 92 90H8Z"/></svg>
+            </div>
             <p>Corte 1 <span>Em breve</span></p>
           </li>
           <li class="cut-card">
-            <div class="cut-photo" aria-hidden="true"></div>
+            <div class="cut-photo" aria-hidden="true">
+              <svg viewBox="0 0 100 100" fill="currentColor"><circle cx="50" cy="50" r="40"/></svg>
+            </div>
             <p>Corte 2 <span>Em breve</span></p>
           </li>
           <li class="cut-card">
-            <div class="cut-photo" aria-hidden="true"></div>
+            <div class="cut-photo" aria-hidden="true">
+              <svg viewBox="0 0 100 100" fill="currentColor"><path d="M12 12h76v76H12z"/></svg>
+            </div>
             <p>Corte 3 <span>Em breve</span></p>
           </li>
         </ul>
       </div>
     </section>
-    <div class="course course-with-photo" id="metodo-sculpt" tabindex="-1">
-      <p class="course-intro">Aprenda a ler a forma do cabelo e a escolher a técnica certa para o resultado que você quer alcançar.</p>
-      <div class="course-photo">
-        <img src="images/suriano-tesoura.jpeg" width="4000" height="6000" alt="Suriano segurando uma tesoura de corte" loading="lazy">
-      </div>
-      <a class="course-link" role="link" aria-disabled="true">
-        <svg class="shapes" width="66" height="20" viewBox="0 0 66 20" fill="currentColor" aria-hidden="true">
-          <path d="M10 2 20 18H0Z"/>
-          <circle cx="33" cy="10" r="8"/>
-          <path d="M50 2h16v16H50z"/>
-        </svg>
-        <div>
-          <strong>Método SCULPT</strong>
-          <span class="status">Curso em breve</span>
+
+    <section class="course course-with-photo" id="metodo-sculpt" tabindex="-1">
+      <div class="container course-grid">
+        <div class="course-photo">
+          <img src="images/suriano-tesoura.jpeg" width="4000" height="6000" alt="Suriano segurando uma tesoura de corte" loading="lazy">
         </div>
-        <span class="course-arrow" aria-hidden="true">↗</span>
-      </a>
-    </div>
+        <div class="course-copy">
+          <p class="course-intro">Aprenda a ler a forma do cabelo e a escolher a técnica certa para o resultado que você quer alcançar.</p>
+          <div class="course-link">
+            <svg class="shapes" width="66" height="20" viewBox="0 0 66 20" fill="currentColor" aria-hidden="true">
+              <path d="M10 2 20 18H0Z"/>
+              <circle cx="33" cy="10" r="8"/>
+              <path d="M50 2h16v16H50z"/>
+            </svg>
+            <div>
+              <strong>Método SCULPT</strong>
+              <span class="status">Curso em breve</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-name">Surianooo</p>
+      <p>Barbeiro e educador no Porto.</p>
+    </div>
+  </footer>
 </body>
 </html>
-

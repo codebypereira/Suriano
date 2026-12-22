@@ -66,7 +66,7 @@ a.btn-fill:hover { background: transparent; border-color: var(--fill-bg); color:
 .course-photo { position: relative; min-height: 32rem; }
 .course-photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 40%; }
 .course-body { display: grid; align-content: center; justify-items: start; gap: var(--space-lg); padding: clamp(var(--space-lg), 5vw, var(--space-3xl)); }
-.shapes { flex: none; color: var(--color-night-ink); }
+.shapes { flex: none; overflow: visible; color: var(--color-night-ink); }
 .course h3 { max-width: none; font-size: var(--text-display-s); line-height: 1.1; }
 .course-intro { font-size: var(--text-lead); line-height: 1.55; color: var(--color-night-muted); max-width: 38ch; }
 
@@ -143,7 +143,7 @@ a.btn-fill:hover { background: transparent; border-color: var(--fill-bg); color:
 
   .course-card { transition: border-color var(--dur-long) var(--ease-out); }
   .course-card:hover { border-color: var(--color-night-ink); }
-  .course-card:hover .shapes > :nth-child(1) { transform: translateY(-4px) rotate(120deg); }
+  .course-card:hover .shapes > :nth-child(1) { transform: translateY(-4px) rotate(360deg); }
   .course-card:hover .shapes > :nth-child(2) { transform: translateY(-4px) scale(1.2); transition-delay: .06s; }
   .course-card:hover .shapes > :nth-child(3) { transform: translateY(-4px) rotate(90deg); transition-delay: .12s; }
 

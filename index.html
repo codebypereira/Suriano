@@ -19,7 +19,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Great+Vibes&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=13">
+  <link rel="stylesheet" href="css/style.css?v=16">
 </head>
 <body>
   <main>
@@ -75,23 +75,56 @@
       </div>
     </section>
 
-    <section class="course course-with-photo" id="metodo-sculpt" tabindex="-1">
-      <div class="container course-grid">
-        <div class="course-photo">
-          <img src="images/suriano-tesoura.jpeg" width="4000" height="6000" alt="Suriano segurando uma tesoura de corte" loading="lazy">
-        </div>
-        <div class="course-copy">
-          <p class="course-intro">Aprenda a ler a forma do cabelo e a escolher a técnica certa para o resultado que você quer alcançar.</p>
-          <div class="course-link">
+    <section class="course course-with-photo" id="metodo-sculpt" tabindex="-1" aria-labelledby="cursos-titulo">
+      <div class="container">
+        <h2 id="cursos-titulo">Cursos</h2>
+        <article class="course-card">
+          <div class="course-photo">
+            <img src="images/suriano-tesoura.jpeg" width="4000" height="6000" alt="Suriano segurando uma tesoura de corte" loading="lazy">
+          </div>
+          <div class="course-body">
             <svg class="shapes" width="66" height="20" viewBox="0 0 66 20" fill="currentColor" aria-hidden="true">
               <path d="M10 2 20 18H0Z"/>
               <circle cx="33" cy="10" r="8"/>
               <path d="M50 2h16v16H50z"/>
             </svg>
-            <div>
-              <strong>Método SCULPT</strong>
-              <span class="status">Curso em breve</span>
-            </div>
+            <h3>Método SCULPT</h3>
+            <p class="course-intro">Aprenda a ler a forma do cabelo e a escolher a técnica certa para o resultado que você quer alcançar.</p>
+            <!-- Quando o WhatsApp estiver pronto, troque o div abaixo por:
+                 <a class="btn btn-fill" href="https://wa.me/NUMERO?text=MENSAGEM" target="_blank" rel="noopener">Quero saber mais</a> -->
+            <div class="btn btn-fill is-soon" aria-disabled="true">Curso em breve</div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="booking" aria-labelledby="agendamento-titulo">
+      <div class="container">
+        <div class="booking-panel">
+          <span class="booking-mark"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="7.5" cy="3.5" r="2"/><circle cx="16.5" cy="3.5" r="2"/><path d="M2 7h20v15H2zM6.75 12.5 9.25 17h-5zM12 12.4a2.35 2.35 0 1 0 0 4.7 2.35 2.35 0 1 0 0-4.7zM15.4 12.6h4.4V17h-4.4z"/></svg></span>
+          <div class="booking-copy">
+            <h2 id="agendamento-titulo">Agendamento</h2>
+            <p>Escolha o dia e a hora e marque online.</p>
+          </div>
+          <a class="btn btn-fill btn-big" href="https://noona.pt/dcria" target="_blank" rel="noopener" id="agendar"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="7.5" cy="3.5" r="2"/><circle cx="16.5" cy="3.5" r="2"/><path d="M2 7h20v15H2zM6.75 12.5 9.25 17h-5zM12 12.4a2.35 2.35 0 1 0 0 4.7 2.35 2.35 0 1 0 0-4.7zM15.4 12.6h4.4V17h-4.4z"/></svg>Agendar horário</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="shop" aria-labelledby="barbearia-titulo">
+      <div class="container shop-grid">
+        <div class="shop-logo">
+          <img src="images/dcria-logo.png" width="900" height="900" alt="Logo da Barbearia D’Cria" loading="lazy">
+        </div>
+        <div class="shop-body">
+          <h2 id="barbearia-titulo">Barbearia D’Cria</h2>
+          <address class="shop-location">
+            <span class="location-mark"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5.07 13.92a8.5 8.5 0 1 1 13.86 0L12 23.5zM9 6v6h6V6z"/></svg></span>
+            <span><strong>Porto</strong><span>Portugal</span></span>
+          </address>
+          <div class="shop-actions">
+            <a class="btn btn-fill" href="https://noona.pt/dcria" target="_blank" rel="noopener"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="7.5" cy="3.5" r="2"/><circle cx="16.5" cy="3.5" r="2"/><path d="M2 7h20v15H2zM6.75 12.5 9.25 17h-5zM12 12.4a2.35 2.35 0 1 0 0 4.7 2.35 2.35 0 1 0 0-4.7zM15.4 12.6h4.4V17h-4.4z"/></svg>Agendar horário</a>
+            <a class="btn btn-line" href="https://maps.app.goo.gl/jHqHmyEUZwD3RpQPA" target="_blank" rel="noopener" id="mapa"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5.07 13.92a8.5 8.5 0 1 1 13.86 0L12 23.5zM9 6v6h6V6z"/></svg>Ver no mapa</a>
           </div>
         </div>
       </div>

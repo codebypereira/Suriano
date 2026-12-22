@@ -46,18 +46,52 @@ h2 { line-height: 1.2; }
 .cut-card:hover { transform: translateY(calc(var(--space-xs) * -1)); }
 .cut-card:active { transform: translateY(calc(var(--space-2xs) * -1)); }
 
+/* Buttons */
+.btn { white-space: nowrap; line-height: 1.2; gap: var(--space-sm); display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: var(--space-sm) var(--space-xl); border: var(--rule-hair) solid transparent; border-radius: var(--radius-pill); font-weight: 600; text-decoration: none; text-align: center; transition: background-color var(--dur-short) var(--ease-out), color var(--dur-short) var(--ease-out), border-color var(--dur-short) var(--ease-out), transform var(--dur-short) var(--ease-out); }
+.btn:active { transform: translateY(1px); }
+.btn-fill { background: var(--fill-bg); color: var(--fill-fg); }
+a.btn-fill:hover { background: transparent; border-color: var(--fill-bg); color: var(--fill-bg); }
+.btn-fill.is-soon { background: transparent; border-color: var(--color-night-rule); color: var(--color-night-muted); cursor: default; }
+.btn-line { border-color: var(--color-ink); color: var(--color-ink); }
+.btn-line:hover { background: var(--color-ink); color: var(--color-paper); }
+.btn-big { width: 100%; font-size: var(--text-lg); }
+.course .btn:focus-visible { outline-color: var(--color-night-ink); }
+.section-note { margin-top: var(--space-md); color: var(--color-muted); font-size: var(--text-lead); }
+
 /* Course */
-.course { background: var(--color-night-2); color: var(--color-night-ink); padding-block: var(--section-gap); scroll-margin-top: var(--space-xl); }
+.course { --fill-bg: var(--color-night-ink); --fill-fg: var(--color-night); background: var(--color-night-2); color: var(--color-night-ink); padding-block: var(--section-gap); scroll-margin-top: var(--space-xl); }
 .course:focus-visible { outline: none; }
-.course-grid { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); column-gap: calc(var(--gap-columns) * 2); align-items: center; }
-.course-photo { position: relative; aspect-ratio: 4 / 5; overflow: hidden; border-radius: var(--radius-card); box-shadow: var(--shadow-card); }
+.course h2 { color: var(--color-night-ink); }
+.course-card { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); margin-top: var(--space-2xl); overflow: hidden; border: var(--rule-hair) solid var(--color-night-rule); border-radius: var(--radius-card); background: var(--color-night-3); color: var(--color-night-ink); }
+.course-photo { position: relative; min-height: 32rem; }
 .course-photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 40%; }
-.course-copy { display: grid; gap: var(--space-xl); }
-.course-intro { font-family: var(--font-display); font-size: var(--text-3xl); font-weight: 500; line-height: 1.2; max-width: 22ch; }
-.course-link { display: flex; align-items: center; gap: var(--space-md); padding: var(--space-md) var(--space-lg); border: var(--rule-hair) solid var(--color-night-rule); border-radius: var(--radius-card); background: var(--color-night-3); }
+.course-body { display: grid; align-content: center; justify-items: start; gap: var(--space-lg); padding: clamp(var(--space-lg), 5vw, var(--space-3xl)); }
 .shapes { flex: none; color: var(--color-night-ink); }
-.course strong { display: block; margin-bottom: var(--space-2xs); font-family: var(--font-display); font-size: var(--text-xl); font-weight: 600; }
-.status { color: var(--color-night-muted); font-size: var(--text-sm); }
+.course h3 { max-width: none; font-size: var(--text-display-s); line-height: 1.1; }
+.course-intro { font-size: var(--text-lead); line-height: 1.55; color: var(--color-night-muted); max-width: 38ch; }
+
+/* Icons */
+.icon { flex: none; width: 1.5rem; height: 1.5rem; fill: currentColor; fill-rule: evenodd; }
+
+/* Booking */
+.booking { background: var(--color-paper); color: var(--color-ink); padding-block: var(--section-gap-s); }
+.booking-panel { --fill-bg: var(--color-night-ink); --fill-fg: var(--color-night); display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: var(--space-xl); align-items: center; padding: clamp(var(--space-lg), 5vw, var(--space-2xl)); border-radius: var(--radius-card); background: var(--color-night); color: var(--color-night-ink); }
+.booking-panel h2 { color: var(--color-night-ink); }
+.booking-panel p { margin-top: var(--space-xs); color: var(--color-night-muted); font-size: var(--text-lead); }
+.booking-mark { display: grid; place-items: center; width: 5rem; height: 5rem; border: var(--rule-hair) solid var(--color-night-rule); border-radius: var(--radius-pill); }
+.booking-mark .icon { width: 2.5rem; height: 2.5rem; }
+.booking-panel .btn:focus-visible { outline-color: var(--color-night-ink); }
+
+/* Shop */
+.shop { --fill-bg: var(--color-ink); --fill-fg: var(--color-paper); background: var(--color-paper-2); color: var(--color-ink); padding-block: var(--section-gap-s); }
+.shop-grid { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: calc(var(--gap-columns) * 2); align-items: center; }
+.shop-logo { display: grid; place-items: center; padding: var(--space-xl); border-radius: var(--radius-card); background: var(--color-night); overflow: hidden; }
+.shop-logo img { width: min(100%, 26rem); height: auto; }
+.shop-location { display: flex; align-items: center; gap: var(--space-md); margin-top: var(--space-xl); padding-block: var(--space-md); border-block: var(--rule-hair) solid var(--color-rule); font-style: normal; }
+.location-mark { display: grid; place-items: center; flex: none; width: 3rem; height: 3rem; border-radius: var(--radius-pill); background: var(--color-ink); color: var(--color-paper); }
+.shop-location strong { display: block; font-family: var(--font-display); font-size: var(--text-xl); font-weight: 600; line-height: 1.2; }
+.shop-location strong + span { color: var(--color-muted); font-size: var(--text-sm); }
+.shop-actions { display: flex; flex-wrap: wrap; gap: var(--space-md); margin-top: var(--space-xl); }
 
 /* Footer */
 .site-footer { background: var(--color-night); color: var(--color-night-muted); padding-block: var(--space-3xl); text-align: center; }
@@ -74,13 +108,16 @@ h2 { line-height: 1.2; }
   .hero-copy > :nth-child(4) { animation-delay: .24s; }
 }
 @media (prefers-reduced-motion: reduce) {
-  .cut-card, .hero-course-link { transition: none; }
+  .cut-card, .hero-course-link, .btn { transition: none; }
   .cut-card:hover { transform: none; }
 }
 
 /* Small screens */
 @media (max-width: 60rem) {
-  .bio-grid, .course-grid { grid-template-columns: minmax(0, 1fr); row-gap: var(--space-xl); }
+  .bio-grid, .shop-grid, .course-card { grid-template-columns: minmax(0, 1fr); row-gap: var(--space-xl); }
+  .course-photo { min-height: 0; aspect-ratio: 4 / 3; }
+  .booking-panel { grid-template-columns: minmax(0, 1fr); justify-items: center; text-align: center; }
+  .shop-actions .btn, .booking-panel .btn { width: 100%; padding-inline: var(--space-md); }
   .cuts-grid { grid-template-columns: minmax(0, 1fr); }
   .cut-card:nth-child(2), .cut-card:nth-child(3) { margin-top: 0; }
   .cut-card:nth-child(1) .cut-photo { aspect-ratio: 16 / 9; }
@@ -92,5 +129,26 @@ h2 { line-height: 1.2; }
   .hero-photo { min-height: 0; height: clamp(19rem, 58svh, 34rem); }
   .hero-photo::after { background: linear-gradient(transparent 72%, var(--color-night)); }
   .hero-copy { padding-block: 0 var(--space-2xl); }
-  .course-photo { aspect-ratio: 4 / 3; }
+}
+
+/* Hover: the three forms move, only where there is a real pointer */
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .cut-photo svg, .btn .icon, .booking-mark .icon, .location-mark .icon, .shapes > *, .monogram { transition: transform var(--dur-long) var(--ease-out); }
+  .shapes > * { transform-box: fill-box; transform-origin: center; }
+
+  /* each cut plays its own geometry */
+  .cut-card:nth-child(1):hover svg { transform: rotate(120deg) scale(1.12); }
+  .cut-card:nth-child(2):hover svg { transform: scale(1.28); }
+  .cut-card:nth-child(3):hover svg { transform: rotate(45deg) scale(1.1); }
+
+  .course-card { transition: border-color var(--dur-long) var(--ease-out); }
+  .course-card:hover { border-color: var(--color-night-ink); }
+  .course-card:hover .shapes > :nth-child(1) { transform: translateY(-4px) rotate(120deg); }
+  .course-card:hover .shapes > :nth-child(2) { transform: translateY(-4px) scale(1.2); transition-delay: .06s; }
+  .course-card:hover .shapes > :nth-child(3) { transform: translateY(-4px) rotate(90deg); transition-delay: .12s; }
+
+  .btn:not(.is-soon):hover .icon { transform: rotate(-10deg) scale(1.18); }
+  .booking-panel:hover .booking-mark .icon { transform: rotate(-8deg) scale(1.15); }
+  .shop-location:hover .location-mark .icon { transform: translateY(-4px); }
+  .monogram:hover { transform: scale(1.08); }
 }

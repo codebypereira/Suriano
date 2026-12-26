@@ -8,7 +8,7 @@ A página apresenta o profissional, sua trajetória e a proposta do método, que
 
 ## Página
 
-Coluna única, pensada para celular, no estilo do card enviado pelo Suriano (`card_vitor_v1_white.html`):
+Coluna única, pensada para celular, no estilo do card enviado pelo Suriano:
 
 - Avatar, nome e faixa animada de especialidades.
 - Sobre, Curso (Método SCULPT, com galeria de fotos), Agendamentos e Barbearia D’Cria.

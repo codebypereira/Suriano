@@ -8,36 +8,23 @@ A página apresenta o profissional, sua trajetória e a proposta do método, que
 
 ## Página
 
-- Retrato em preto e branco e monograma SC. abaixo da assinatura.
-- Nome em Great Vibes e assinatura do método.
-- Biografia completa com destaques em negrito sobre fundo off-white.
-- Bloco do Método SCULPT com a indicação “Curso em breve”.
-- Layout responsivo para celular e computador.
+Coluna única, pensada para celular, no estilo do card enviado pelo Suriano (`card_vitor_v1_white.html`):
+
+- Avatar, nome e faixa animada de especialidades.
+- Sobre, Curso (Método SCULPT, com galeria de fotos), Agendamentos e Barbearia D’Cria.
 
 ## Tecnologias
 
-HTML5 e CSS, com os estilos no arquivo `css/style.css`. A fonte Great Vibes é carregada pelo Google Fonts.
+HTML, CSS (`css/style.css`) e JavaScript sem dependências (`js/app.js`). As fontes Inter e Plus Jakarta Sans vêm do Google Fonts.
 
 ## Abrir localmente
 
-Baixe ou clone o repositório e abra o arquivo `index.html` no navegador. Mantenha as pastas `css` e `images` junto dele para carregar os estilos e as imagens. É necessária conexão com a internet para carregar a Great Vibes.
+Abra o `index.html` no navegador, com as pastas `css`, `js` e `images` junto dele.
 
-## Arquivos principais
+## Pendências
 
-| Arquivo | Conteúdo |
-| --- | --- |
-| `index.html` | Estrutura e textos da página |
-| `css/style.css` | Estilos e regras de responsividade |
-| `images/suriano-retrato.jpeg` | Retrato de Suriano |
-| `images/suriano-tesoura.jpeg` | Foto de Suriano na seção do curso |
-| `images/sculpt-monograma.png` | Monograma do Método SCULPT |
-| `LICENSE` | Licença do repositório |
-
-## Editar a página
-
-Os textos estão em `index.html`, e os estilos estão em `css/style.css`. A seção `.bio` contém a biografia, e as marcações `<strong>` definem os trechos em negrito.
-
-O endereço do curso ainda está pendente. Quando estiver disponível, o bloco `.course` pode receber um link com a chamada “Conhecer o curso”.
+- Link do curso (WhatsApp ou inscrição): há um comentário no `index.html` marcando onde entra.
+- Instagram: a seção Redes ainda não foi incluída.
 
 ## Publicação
 

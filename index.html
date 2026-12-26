@@ -19,7 +19,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=23">
+  <link rel="stylesheet" href="css/style.css?v=24">
 </head>
 <body>
   <canvas id="starfield" aria-hidden="true"></canvas>
@@ -38,18 +38,17 @@
     </header>
   </div>
 
-  <button type="button" class="spotlight" id="spotlight" aria-label="Especialidades: tesoura, barbearia, Método SCULPT, mentoria. Toque para avançar">
+  <button type="button" class="spotlight" id="spotlight" aria-label="Especialidades: tesoura, barbearia, Método SCULPT. Toque para avançar">
     <span class="spotlight-line">
       <span class="ornament" aria-hidden="true">✦</span>
       <span class="stage" aria-hidden="true">
         <span class="word is-active">Tesoura</span>
         <span class="word">Barbearia</span>
         <span class="word">Método SCULPT</span>
-        <span class="word">Mentoria</span>
       </span>
       <span class="ornament" aria-hidden="true">✦</span>
     </span>
-    <span class="spot-dots" aria-hidden="true"><i class="active"></i><i></i><i></i><i></i></span>
+    <span class="spot-dots" aria-hidden="true"><i class="active"></i><i></i><i></i></span>
   </button>
 
   <main class="column">
@@ -100,9 +99,7 @@
             <p class="credit">Fotos ilustrativas do Unsplash, exceto a primeira.</p>
           </div>
 
-          <!-- Quando houver o link (WhatsApp ou inscrição), troque o span abaixo por:
-               <a class="btn btn-ink" href="LINK" target="_blank" rel="noopener">Quero saber mais</a> -->
-          <span class="btn btn-soon">Curso em breve</span>
+          <a class="btn btn-ink" id="curso" href="https://wa.me/351968595630?text=Ol%C3%A1%20Suriano%21%20Vi%20o%20seu%20site%20e%20gostaria%20de%20saber%20mais%20sobre%20o%20curso%20M%C3%A9todo%20SCULPT." target="_blank" rel="noopener">Quero saber mais</a>
         </div>
       </article>
     </section>
@@ -124,7 +121,14 @@
       </article>
     </section>
 
-    <!-- Seção REDES: falta o @ do Instagram. Quando houver, incluir aqui o cartão. -->
+    <section class="block reveal" aria-labelledby="redes-titulo">
+      <h2 class="divider" id="redes-titulo">Redes</h2>
+      <a class="card social" href="https://www.instagram.com/surianooo/" target="_blank" rel="noopener" id="instagram">
+        <span class="social-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 2h20v20H2zM12 7a5 5 0 1 0 0 10 5 5 0 1 0 0-10zM16.5 4.5h3v3h-3z"/></svg></span>
+        <span class="social-text"><strong>Me siga no Instagram</strong><span>@surianooo</span></span>
+        <svg class="stroke" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+      </a>
+    </section>
 
     <footer class="reveal"><p>© 2026 V. Suriano</p></footer>
   </main>
@@ -134,6 +138,6 @@
     <img alt="">
   </dialog>
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
-  <script src="js/app.js"></script>
+  <script src="js/app.js?v=2"></script>
 </body>
 </html>

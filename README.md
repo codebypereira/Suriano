@@ -11,7 +11,8 @@ A página apresenta o profissional, sua trajetória e a proposta do método, que
 Coluna única, pensada para celular, no estilo do card enviado pelo Suriano:
 
 - Avatar, nome e faixa animada de especialidades.
-- Sobre, Curso (Método SCULPT, com galeria de fotos), Agendamentos e Barbearia D’Cria.
+- Sobre, Curso (Método SCULPT, com galeria de fotos), Agendamentos, Barbearia D’Cria e Instagram.
+- O botão do curso abre o WhatsApp com uma mensagem pronta.
 
 ## Tecnologias
 
@@ -20,11 +21,6 @@ HTML, CSS (`css/style.css`) e JavaScript sem dependências (`js/app.js`). As fon
 ## Abrir localmente
 
 Abra o `index.html` no navegador, com as pastas `css`, `js` e `images` junto dele.
-
-## Pendências
-
-- Link do curso (WhatsApp ou inscrição): há um comentário no `index.html` marcando onde entra.
-- Instagram: a seção Redes ainda não foi incluída.
 
 ## Publicação
 
